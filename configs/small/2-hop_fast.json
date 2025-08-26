@@ -1,0 +1,15 @@
+{
+  "training_data": "https://huggingface.co/datasets/ykyao/multi-hop_implicit_reasoning/resolve/main/small/hop2/size_1/train.json",
+  "per_device_train_batch_size": 512,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 0.0005,
+  "warmup_steps": 1000,
+  "max_steps": 20000,
+  "num_train_epochs": -1,
+  "logging_dir": "./logs",
+  "logging_steps": 100,
+  "save_steps": 1000,
+  "save_total_limit": 100,
+  "seed": 0,
+  "add_tokens": true
+}
